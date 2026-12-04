@@ -1,0 +1,82 @@
+{
+	"id": "c02a8b1e-e807-48d3-8bb4-d74cd5aa2309",
+	"name": "ServeRest Online",
+	"values": [
+		{
+			"key": "baseUrl",
+			"value": "https://serverest.dev",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "tokenAdmin",
+			"type": "default",
+			"enabled": true,
+			"secret": true
+		},
+		{
+			"key": "tokenU3",
+			"type": "default",
+			"enabled": true,
+			"secret": true
+		},
+		{
+			"key": "idAdmin",
+			"type": "default",
+			"enabled": true,
+			"secret": true
+		},
+		{
+			"key": "idU2",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idU3",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idP1",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idP2",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idP3",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idCarrinho1",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "idCarrinho2",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "testesenha",
+			"type": "default",
+			"enabled": true,
+			"secret": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-04T01:12:09.191Z",
+	"_postman_exported_using": "Postman/12.39.5"
+}
