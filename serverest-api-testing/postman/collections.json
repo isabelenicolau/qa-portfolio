@@ -1,0 +1,4683 @@
+{
+  "info": {
+    "_collection_link": "https://go.postman.co/collection/60663610-f22f62a0-1976-4d8b-a8d4-8c50aad902e2?source=collection_link",
+    "_exporter_id": "60663610",
+    "_postman_id": "f22f62a0-1976-4d8b-a8d4-8c50aad902e2",
+    "name": "ServeRest API Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "item": [
+        {
+          "name": "Cadastro P2",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Teclado QA r5v8\",\r\n  \"preco\": 200,\r\n  \"descricao\": \"Teclado ABNT2\",\r\n  \"quantidade\": 5\r\n}\r\n"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos"
+              ],
+              "raw": "{{baseUrl}}/produtos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Cadastro realizado com sucesso\",\n  \"_id\": \"7ZHf7ygIGHeQLlAk\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.40, rate_limit;st=ok;dur=0.08, auth;st=ok;dur=2.26, schema;st=ok;dur=0.30, rules;st=ok;dur=2.37"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "8ce997cd1039802b079b73b727e74b4e"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 16:21:55 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "82"
+                }
+              ],
+              "name": "Cadastro P2",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Teclado QA r5v8\",\r\n  \"preco\": 200,\r\n  \"descricao\": \"Teclado ABNT2\",\r\n  \"quantidade\": 5\r\n}\r\n"
+                },
+                "header": [
+                  {
+                    "key": "tokenAdmin",
+                    "value": "{{bearer_token_0uj8}}"
+                  }
+                ],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos"
+                  ],
+                  "raw": "{{baseUrl}}/produtos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Cadastro U2 sem carrinho",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"nome\": \"Excluir Sem Carrinho r5v8\",\r\n    \"email\": \"excluir.r5v8@qa.com.br\",\r\n    \"password\": \"Excl@2026\",\r\n    \"administrador\": \"false\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios"
+              ],
+              "raw": "{{baseUrl}}/usuarios"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cadastro U3 com carrinho",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"nome\": \"Comum Com Carrinho r5v8\",\r\n    \"email\": \"carrinho.r5v8@qa.com.br\",\r\n    \"password\": \"Carr@2026\",\r\n    \"administrador\": \"false\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios"
+              ],
+              "raw": "{{baseUrl}}/usuarios"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Cadastro realizado com sucesso\",\n  \"_id\": \"7tRBolxrC5O0WM3H\"\n}",
+              "code": 200,
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.40, rate_limit;st=ok;dur=0.09, schema;st=ok;dur=0.25, rules;st=ok;dur=2.89"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "e86fab62044ff0c745d1132dc3719b11;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 16:30:02 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "82"
+                }
+              ],
+              "name": "Cadastro U3 com carrinho",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n    \"nome\": \"Comum Com Carrinho r5v8\",\r\n    \"email\": \"carrinho.r5v8@qa.com.br\",\r\n    \"password\": \"Carr@2026\",\r\n    \"administrador\": \"false\"\r\n}"
+                },
+                "header": [],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "login"
+                  ],
+                  "raw": "{{baseUrl}}/login"
+                }
+              },
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "name": "Login U3",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"email\": \"carrinho.r5v8@qa.com.br\",\r\n    \"password\": \"Carr@2026\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "login"
+              ],
+              "raw": "{{baseUrl}}/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Carrinho U3",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"produtos\": [\r\n    {\r\n      \"idProduto\": \"7ZHf7ygIGHeQLlAk\",\r\n      \"quantidade\": 1\r\n    }\r\n  ]\r\n}"
+            },
+            "header": [
+              {
+                "key": "authorization",
+                "value": "{{tokenU3}}"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos"
+              ],
+              "raw": "{{baseUrl}}/carrinhos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Cadastro realizado com sucesso\",\n  \"_id\": \"TaIjX0fxl8tzgv7z\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.41, rate_limit;st=ok;dur=0.09, auth;st=ok;dur=1.36, schema;st=ok;dur=0.18, rules;st=ok;dur=2.38, rules.single_cart;st=ok, rules.no_duplicate_product;st=ok, rules.product_exists;st=ok, rules.enough_stock;st=ok, rules.safe_totals;st=ok, write;st=ok;dur=2.33"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "6963b7350e0309db1d3238aedfa36dcb"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 16:42:26 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "82"
+                }
+              ],
+              "name": "Carrinho U3",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"produtos\": [\r\n    {\r\n      \"idProduto\": \"7ZHf7ygIGHeQLlAk\",\r\n      \"quantidade\": 1\r\n    }\r\n  ]\r\n}"
+                },
+                "header": [
+                  {
+                    "key": "authorization",
+                    "value": "{{bearer_token_0dyj}}"
+                  }
+                ],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Produto P3",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Produto Excluir r5v8\",\r\n  \"preco\": 80,\r\n  \"descricao\": \"Teste de exclusão\",\r\n  \"quantidade\": 5\r\n}\r\n"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos"
+              ],
+              "raw": "{{baseUrl}}/produtos"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "00 Preparação"
+    },
+    {
+      "item": [
+        {
+          "name": "CT-06 Login com credenciais válidas",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"email\": \"adm.r5v8@qa.com.br\",\r\n    \"password\": \"Adm@2026\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "login"
+              ],
+              "raw": "{{baseUrl}}/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CT-07 Login com senha incorreta",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"email\": \"adm.r5v8@qa.com.br\",\r\n    \"password\": \"Errada@99\"\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "login"
+              ],
+              "raw": "{{baseUrl}}/login"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Email e/ou senha inválidos\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "401"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.85, rate_limit;st=ok;dur=0.32, schema;st=ok;dur=0.25, rules;st=failed;dur=0.26"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "fc25b57c47f176bac8f3843fb3282cd5;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 16:07:08 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "48"
+                }
+              ],
+              "name": "CT-07 Login com senha incorreta",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n    \"email\": \"adm.r5v8@qa.com.br\",\r\n    \"password\": \"Errada@99\"\r\n}"
+                },
+                "header": [],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "login"
+                  ],
+                  "raw": "{{baseUrl}}/login"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "name": "01 Login"
+    },
+    {
+      "item": [
+        {
+          "item": [
+            {
+              "name": "Listar usuários - sem token",
+              "request": {
+                "header": [],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios"
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Consultar usuário - com token",
+              "request": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    "8iT8OntAW8BI7UGb"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios/8iT8OntAW8BI7UGb"
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Listar usuários - com token",
+              "request": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios"
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Consultar usuário - sem token",
+              "request": {
+                "header": [],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    "8iT8OntAW8BI7UGb"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios/8iT8OntAW8BI7UGb"
+                }
+              },
+              "response": []
+            }
+          ],
+          "name": "BUG-001 - Exposição de senha"
+        },
+        {
+          "name": "CT-01 Cadastrar admin válido",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"nome\": \"Adm QA r5v8\",\r\n    \"email\": \"adm.r5v8@qa.com.br\",\r\n    \"password\": \"Adm@2026\",\r\n    \"administrador\": \"true\"\r\n}\r\n"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios"
+              ],
+              "raw": "{{baseUrl}}/usuarios"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Cadastro realizado com sucesso\",\n  \"_id\": \"oeMC0B2zjvgCBgIx\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.49, rate_limit;st=ok;dur=0.11, schema;st=ok;dur=0.25, rules;st=ok;dur=0.85"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "2e5193e77b3b39ffcd3924724b110730;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 11:44:18 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "82"
+                }
+              ],
+              "name": "CT-01 Cadastrar admin válido",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n    \"nome\": \"Adm QA r5v8\",\r\n    \"email\": \"adm.r5v8@qa.com.br\",\r\n    \"password\": \"Adm@2026\",\r\n    \"administrador\": \"true\"\r\n}\r\n"
+                },
+                "header": [],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-02 Cadastrar com email existente",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"nome\": \"Duplicado r5v8\",\r\n    \"email\": \"adm.r5v8@qa.com.br\",\r\n    \"password\": \"Dup@2026\",\r\n    \"administrador\": \"false\"\r\n}\r\n"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios"
+              ],
+              "raw": "{{baseUrl}}/usuarios"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Este email já está sendo usado\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.40, rate_limit;st=ok;dur=0.12, schema;st=ok;dur=0.29, rules;st=failed;dur=0.26"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "e03457bac39ab1cf83305581e7a50667;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 15:29:47 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "53"
+                }
+              ],
+              "name": "CT-02 Cadastrar com email existente",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n    \"nome\": \"Duplicado r5v8\",\r\n    \"email\": \"adm.r5v8@qa.com.br\",\r\n    \"password\": \"Dup@2026\",\r\n    \"administrador\": \"false\"\r\n}\r\n"
+                },
+                "header": [],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-03 Cadastrar com credenciais inválidas",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"nome\": \"\",\r\n    \"email\": \"comum.r5v8qa.com.br\",\r\n    \"password\": \"\",\r\n    \"administrador\": \"true\"\r\n}\r\n"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios"
+              ],
+              "raw": "{{baseUrl}}/usuarios"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"nome\": \"nome não pode ficar em branco\",\n  \"email\": \"email deve ser um email válido\",\n  \"password\": \"password não pode ficar em branco\"\n}",
+              "code": 200,
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.60, rate_limit;st=ok;dur=0.09, schema;st=failed;dur=0.70, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "3d761ad3b81df9cec34a424e058cc1db;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 15:42:33 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "150"
+                }
+              ],
+              "name": "CT-03 Cadastrar com credenciais inválidas",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n    \"nome\": \"\",\r\n    \"email\": \"comum.r5v8qa.com.br\",\r\n    \"password\": \"\",\r\n    \"administrador\": \"true\"\r\n}\r\n"
+                },
+                "header": [],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios"
+                }
+              },
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "name": "CT-04 Consultar usuário por ID válido",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios",
+                "oeMC0B2zjvgCBgIx"
+              ],
+              "raw": "{{baseUrl}}/usuarios/oeMC0B2zjvgCBgIx"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"nome\": \"Adm QA r5v8\",\n  \"email\": \"adm.r5v8@qa.com.br\",\n  \"password\": \"Adm@2026\",\n  \"administrador\": \"true\",\n  \"_id\": \"oeMC0B2zjvgCBgIx\"\n}",
+              "code": 200,
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.16, rate_limit;st=ok;dur=0.14, schema;st=ok;dur=0.29, read;st=ok;dur=0.35"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "3fef04b00fb3ddfca2ef4685f929c6e2;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 15:51:46 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "152"
+                }
+              ],
+              "name": "CT-04 Consultar usuário por ID válido",
+              "originalRequest": {
+                "header": [],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    "oeMC0B2zjvgCBgIx"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios/oeMC0B2zjvgCBgIx"
+                }
+              },
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "name": "CT-05 Consultar usuário por ID inexistente",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios",
+                "Zx9Kp2Lm4Qw7Rt1V"
+              ],
+              "raw": "{{baseUrl}}/usuarios/Zx9Kp2Lm4Qw7Rt1V"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Usuário não encontrado\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.09, rate_limit;st=ok;dur=0.08, schema;st=ok;dur=0.11, read;st=failed;dur=0.17"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "057914297cc93b1c2d5dc112d357563f"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:57:36 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "45"
+                }
+              ],
+              "name": "CT-05 Consultar usuário por ID inexistente",
+              "originalRequest": {
+                "header": [],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    "Zx9Kp2Lm4Qw7Rt1V"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios/Zx9Kp2Lm4Qw7Rt1V"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-08 Excluir usuário sem carrinho como adm",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{bearer_token_05f5}}"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios",
+                "EFzFtYTcG5TIxgMu"
+              ],
+              "raw": "{{baseUrl}}/usuarios/EFzFtYTcG5TIxgMu"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Registro excluído com sucesso\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.11, rate_limit;st=ok;dur=0.09, schema;st=ok;dur=0.16, rules;st=ok;dur=0.99"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "dfd9926b119d007d139e8d3cc1640afb;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Wed, 02 Dec 2026 16:49:36 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "51"
+                }
+              ],
+              "name": "CT-08 Excluir usuário sem carrinho como adm",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{bearer_token_05f5}}"
+                  }
+                ],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    "EFzFtYTcG5TIxgMu"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios/EFzFtYTcG5TIxgMu"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-09 Excluir usuário com carrinho como adm",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "usuarios",
+                "WYfrHCqzfQYIjXUk"
+              ],
+              "raw": "{{baseUrl}}/usuarios/WYfrHCqzfQYIjXUk"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Não é permitido excluir usuário com carrinho cadastrado\",\n  \"idCarrinho\": \"qhq9YGxbSFSj6OPn\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.12, rate_limit;st=ok;dur=0.08, schema;st=ok;dur=0.06, rules;st=failed;dur=0.17"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "63e44575783ee626f677a4e130932fbe"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 15:04:59 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "117"
+                }
+              ],
+              "name": "CT-09 Excluir usuário com carrinho como adm",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    "WYfrHCqzfQYIjXUk"
+                  ],
+                  "raw": "{{baseUrl}}/usuarios/WYfrHCqzfQYIjXUk"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "name": "02 Usuários"
+    },
+    {
+      "item": [
+        {
+          "name": "CT-10 Cadastrar produto como adm",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Mouse QA r5v8\",\r\n  \"preco\": 150,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos"
+              ],
+              "raw": "{{baseUrl}}/produtos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Cadastro realizado com sucesso\",\n  \"_id\": \"Y9dL9Z0mvVWR5w0S\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.74, rate_limit;st=ok;dur=0.12, auth;st=ok;dur=1.72, schema;st=ok;dur=0.11, rules;st=ok;dur=1.14"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "e03242f174320dffe005b8f2ff39e423;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:09:31 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "82"
+                }
+              ],
+              "name": "CT-10 Cadastrar produto como adm",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Mouse QA r5v8\",\r\n  \"preco\": 150,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos"
+                  ],
+                  "raw": "{{baseUrl}}/produtos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-11 Cadastrar produto sem token",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Produto Sem Token r5v8\",\r\n  \"preco\": 100,\r\n  \"descricao\": \"Teste\",\r\n  \"quantidade\": 5\r\n}\r\n\r\n"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos"
+              ],
+              "raw": "{{baseUrl}}/produtos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Token de acesso ausente, inválido, expirado ou usuário do token não existe mais\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "401"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.47, rate_limit;st=ok;dur=0.13, auth;st=failed;dur=0.13;reason=token_missing, schema;st=not_run, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "ee2c176ed90876d49426090e14a6189a;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:15:32 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "103"
+                }
+              ],
+              "name": "CT-11 Cadastrar produto sem token",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Produto Sem Token r5v8\",\r\n  \"preco\": 100,\r\n  \"descricao\": \"Teste\",\r\n  \"quantidade\": 5\r\n}\r\n\r\n"
+                },
+                "header": [],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos"
+                  ],
+                  "raw": "{{baseUrl}}/produtos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-12 Cadastrar produto com nome duplicado como administrador",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Mouse QA r5v8\",\r\n  \"preco\": 150,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos"
+              ],
+              "raw": "{{baseUrl}}/produtos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Já existe produto com esse nome\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.38, rate_limit;st=ok;dur=0.15, auth;st=ok;dur=2.16, schema;st=ok;dur=0.18, rules;st=failed;dur=0.60"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "d8bd74f990742d2a755dfc1c073e08fa;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:25:28 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "53"
+                }
+              ],
+              "name": "CT-12 Cadastrar produto com nome duplicado como administrador",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Mouse QA r5v8\",\r\n  \"preco\": 150,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos"
+                  ],
+                  "raw": "{{baseUrl}}/produtos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-13 Buscar produto com ID válido",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Y9dL9Z0mvVWR5w0S"
+              ],
+              "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"nome\": \"Mouse QA r5v8\",\n  \"preco\": 150,\n  \"descricao\": \"Mouse sem fio\",\n  \"quantidade\": 10,\n  \"_id\": \"Y9dL9Z0mvVWR5w0S\"\n}",
+              "code": 200,
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.15, rate_limit;st=ok;dur=0.20, schema;st=ok;dur=0.32, read;st=ok;dur=1.57"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "539de319309e2e94b5268aa075b9f34b;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:27:58 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "136"
+                }
+              ],
+              "name": "CT-13 Buscar produto com ID válido",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Y9dL9Z0mvVWR5w0S"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+                }
+              },
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "name": "CT-14 Buscar produto com ID inexistente",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Qa9Wm3Xr7Tz2Ld5N"
+              ],
+              "raw": "{{baseUrl}}/produtos/Qa9Wm3Xr7Tz2Ld5N"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Produto não encontrado\"\n}",
+              "code": 200,
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.10, rate_limit;st=ok;dur=0.10, schema;st=ok;dur=0.65, read;st=failed;dur=0.25"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "7b427628eea021183b00b2c2d24e9977;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:29:00 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "44"
+                }
+              ],
+              "name": "CT-14 Buscar produto com ID inexistente",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": ""
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Qa9Wm3Xr7Tz2Ld5N"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Qa9Wm3Xr7Tz2Ld5N"
+                }
+              },
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "name": "CT-15 Excluir produto que faz parte de um carrinho como administrador.",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "MVZXbN51i8xker7C"
+              ],
+              "raw": "{{baseUrl}}/produtos/MVZXbN51i8xker7C"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Não é permitido excluir produto que faz parte de carrinho\",\n  \"idCarrinhos\": [\n    \"qhq9YGxbSFSj6OPn\"\n  ]\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.13, rate_limit;st=ok;dur=0.11, auth;st=ok;dur=1.91, schema;st=ok;dur=0.10, rules;st=failed;dur=0.21"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "80c3794e1460328e3c835c2205b913d7;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:32:35 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "135"
+                }
+              ],
+              "name": "CT-15 Excluir produto que faz parte de um carrinho como administrador.",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "MVZXbN51i8xker7C"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/MVZXbN51i8xker7C"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-16 Excluir produto que não faz parte de um carrinho como administrador",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "M9YITgZDsuBUB2z7"
+              ],
+              "raw": "{{baseUrl}}/produtos/M9YITgZDsuBUB2z7"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Registro excluído com sucesso\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.10, rate_limit;st=ok;dur=0.07, auth;st=ok;dur=1.91, schema;st=ok;dur=0.07, rules;st=ok;dur=0.92"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "15ef68158fa45beaf448141246322373;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:36:59 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "51"
+                }
+              ],
+              "name": "CT-16 Excluir produto que não faz parte de um carrinho como administrador",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "M9YITgZDsuBUB2z7"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/M9YITgZDsuBUB2z7"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-17 Excluir produto sem token",
+          "request": {
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "MVZXbN51i8xker7C"
+              ],
+              "raw": "{{baseUrl}}/produtos/MVZXbN51i8xker7C"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Token de acesso ausente, inválido, expirado ou usuário do token não existe mais\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "401"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.13, rate_limit;st=ok;dur=0.09, auth;st=failed;dur=0.13;reason=token_missing, schema;st=not_run, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "526f8da643d7b135e30c980fb17aab9d;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:46:09 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "103"
+                }
+              ],
+              "name": "CT-17 Excluir produto sem token",
+              "originalRequest": {
+                "header": [
+                  {
+                    "disabled": true,
+                    "key": "Authorization",
+                    "value": ""
+                  }
+                ],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "MVZXbN51i8xker7C"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/MVZXbN51i8xker7C"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-18 Editar produto com nome existente como adm",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Teclado QA r5v8\",\r\n  \"preco\": 150,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Y9dL9Z0mvVWR5w0S"
+              ],
+              "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Já existe produto com esse nome\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.54, rate_limit;st=ok;dur=0.14, auth;st=ok;dur=2.26, schema;st=ok;dur=0.17, rules;st=failed;dur=0.45"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "c82d43c4340de9e5ada7bd414566989e;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:50:09 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "53"
+                }
+              ],
+              "name": "CT-18 Editar produto com nome existente como adm",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Teclado QA r5v8\",\r\n  \"preco\": 150,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "PUT",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Y9dL9Z0mvVWR5w0S"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-19 Editar produto inexistente como administrador",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Produto Via PUT r5v8\",\r\n  \"preco\": 60,\r\n  \"descricao\": \"Criado pelo PUT\",\r\n  \"quantidade\": 3\r\n}\r\n"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Hn4Vb8Zc2Xk6Pq9S"
+              ],
+              "raw": "{{baseUrl}}/produtos/Hn4Vb8Zc2Xk6Pq9S"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Cadastro realizado com sucesso\",\n  \"_id\": \"AEGniRu1nEGZLb5R\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.29, rate_limit;st=ok;dur=0.07, auth;st=ok;dur=1.58, schema;st=ok;dur=0.12, rules;st=ok;dur=3.34"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "b1096ff64c91cfe5ddd89476062b07df;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 15:33:07 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "82"
+                }
+              ],
+              "name": "CT-19 Editar produto inexistente como administrador",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Produto Via PUT r5v8\",\r\n  \"preco\": 60,\r\n  \"descricao\": \"Criado pelo PUT\",\r\n  \"quantidade\": 3\r\n}\r\n"
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "PUT",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Hn4Vb8Zc2Xk6Pq9S"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Hn4Vb8Zc2Xk6Pq9S"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-20 Editar produto sem token",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Mouse QA r5v8 editado\",\r\n  \"preco\": 160,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+            },
+            "header": [
+              {
+                "disabled": true,
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Y9dL9Z0mvVWR5w0S"
+              ],
+              "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Token de acesso ausente, inválido, expirado ou usuário do token não existe mais\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "401"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.30, rate_limit;st=ok;dur=0.09, auth;st=failed;dur=0.10;reason=token_missing, schema;st=not_run, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "3f7788a120f2288e6084815d3fc6f202;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 13:55:30 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "103"
+                }
+              ],
+              "name": "CT-20 Editar produto sem token",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Mouse QA r5v8 editado\",\r\n  \"preco\": 160,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+                },
+                "header": [
+                  {
+                    "disabled": true,
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "PUT",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Y9dL9Z0mvVWR5w0S"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-22 Estoque reduz ao criar carrinho",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Y9dL9Z0mvVWR5w0S"
+              ],
+              "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"nome\": \"Mouse QA r5v8\",\n  \"preco\": 150,\n  \"descricao\": \"Mouse sem fio\",\n  \"quantidade\": 7,\n  \"_id\": \"Y9dL9Z0mvVWR5w0S\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.10, rate_limit;st=ok;dur=0.28, schema;st=ok;dur=0.11, read;st=ok;dur=0.23"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "f5073d1694de0f9a6bc95fa85d1bfdc5"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:07:40 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "135"
+                }
+              ],
+              "name": "CT-22 Estoque reduz ao criar carrinho",
+              "originalRequest": {
+                "header": [],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Y9dL9Z0mvVWR5w0S"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-28 Estoque retorna após cancelamento",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Y9dL9Z0mvVWR5w0S"
+              ],
+              "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"nome\": \"Mouse QA r5v8\",\n  \"preco\": 150,\n  \"descricao\": \"Mouse sem fio\",\n  \"quantidade\": 10,\n  \"_id\": \"Y9dL9Z0mvVWR5w0S\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.08, rate_limit;st=ok;dur=0.07, schema;st=ok;dur=0.10, read;st=ok;dur=0.24"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "68aee579ba61e99e416bb479a3cc4406"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:22:24 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "136"
+                }
+              ],
+              "name": "CT-28 Estoque retorna após cancelamento",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Y9dL9Z0mvVWR5w0S"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-33 Cadastrar produto como usuário comum",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Produto Comum r5v8\",\r\n  \"preco\": 100,\r\n  \"descricao\": \"Teste\",\r\n  \"quantidade\": 5\r\n}\r\n"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenU3}}"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos"
+              ],
+              "raw": "{{baseUrl}}/produtos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Rota exclusiva para administradores\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "403"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.30, rate_limit;st=ok;dur=0.09, auth;st=failed;dur=1.90;reason=not_admin, schema;st=not_run, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "05a144b48184df5ab63d2ee58c6df94b;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:51:40 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "56"
+                }
+              ],
+              "name": "CT-33 Cadastrar produto como usuário comum",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Produto Comum r5v8\",\r\n  \"preco\": 100,\r\n  \"descricao\": \"Teste\",\r\n  \"quantidade\": 5\r\n}\r\n"
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenU3}}"
+                  }
+                ],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos"
+                  ],
+                  "raw": "{{baseUrl}}/produtos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-34 Excluir produto como usuário comum",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenU3}}"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Y9dL9Z0mvVWR5w0S"
+              ],
+              "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Rota exclusiva para administradores\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "403"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.12, rate_limit;st=ok;dur=0.21, auth;st=failed;dur=1.97;reason=not_admin, schema;st=not_run, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "e473392d4678c802077c7eaedc304f0b;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:54:10 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "56"
+                }
+              ],
+              "name": "CT-34 Excluir produto como usuário comum",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenU3}}"
+                  }
+                ],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Y9dL9Z0mvVWR5w0S"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-35 Editar produto como usuário comum",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"nome\": \"Mouse QA r5v8 alterado\",\r\n  \"preco\": 150,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenU3}}"
+              }
+            ],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "produtos",
+                "Y9dL9Z0mvVWR5w0S"
+              ],
+              "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Rota exclusiva para administradores\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "403"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.36, rate_limit;st=ok;dur=0.09, auth;st=failed;dur=5.05;reason=not_admin, schema;st=not_run, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "2e6d2d8fcd38796e2c5eb4e311c6dffd;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:56:40 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "56"
+                }
+              ],
+              "name": "CT-35 Editar produto como usuário comum",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"nome\": \"Mouse QA r5v8 alterado\",\r\n  \"preco\": 150,\r\n  \"descricao\": \"Mouse sem fio\",\r\n  \"quantidade\": 10\r\n}\r\n"
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenU3}}"
+                  }
+                ],
+                "method": "PUT",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "produtos",
+                    "Y9dL9Z0mvVWR5w0S"
+                  ],
+                  "raw": "{{baseUrl}}/produtos/Y9dL9Z0mvVWR5w0S"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "name": "03 Produtos"
+    },
+    {
+      "item": [
+        {
+          "name": "CT-21 Cadastrar carrinho como administrador",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"produtos\": [\r\n    {\r\n      \"idProduto\": \"Y9dL9Z0mvVWR5w0S\",\r\n      \"quantidade\": 3\r\n    }\r\n  ]\r\n}"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos"
+              ],
+              "raw": "{{baseUrl}}/carrinhos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Cadastro realizado com sucesso\",\n  \"_id\": \"i862cx3ryrP8P6qT\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "201"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=2.06, rate_limit;st=ok;dur=1.33, auth;st=ok;dur=1.39, schema;st=ok;dur=0.16, rules;st=ok;dur=3.75, rules.single_cart;st=ok, rules.no_duplicate_product;st=ok, rules.product_exists;st=ok, rules.enough_stock;st=ok, rules.safe_totals;st=ok, write;st=ok;dur=3.80"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "2070ca2ddcc06843466ddef0bfaa871b"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:00:35 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "82"
+                }
+              ],
+              "name": "CT-21 Cadastrar carrinho como administrador",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"produtos\": [\r\n    {\r\n      \"idProduto\": \"Y9dL9Z0mvVWR5w0S\",\r\n      \"quantidade\": 3\r\n    }\r\n  ]\r\n}"
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-25 Buscar carrinho com ID válido",
+          "request": {
+            "header": [
+              {
+                "disabled": true,
+                "key": "authorization",
+                "value": "{{tokenU3}}"
+              }
+            ],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos",
+                "i862cx3ryrP8P6qT"
+              ],
+              "raw": "{{baseUrl}}/carrinhos/i862cx3ryrP8P6qT"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"produtos\": [\n    {\n      \"idProduto\": \"Y9dL9Z0mvVWR5w0S\",\n      \"quantidade\": 3,\n      \"precoUnitario\": 150\n    }\n  ],\n  \"precoTotal\": 450,\n  \"quantidadeTotal\": 3,\n  \"idUsuario\": \"K1inpdzXfZrIisdi\",\n  \"_id\": \"i862cx3ryrP8P6qT\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=1.17, rate_limit;st=ok;dur=2.76, schema;st=ok;dur=0.09, read;st=ok;dur=0.23"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "a4616ce2b007b9d1ce65d402ef374272;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:03:25 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "271"
+                }
+              ],
+              "name": "CT-25 Buscar carrinho com ID válido",
+              "originalRequest": {
+                "header": [
+                  {
+                    "disabled": true,
+                    "key": "authorization",
+                    "value": "{{tokenU3}}"
+                  }
+                ],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos",
+                    "i862cx3ryrP8P6qT"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos/i862cx3ryrP8P6qT"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-23 Cadastrar mais de um carrinho por usuário como adm",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"produtos\": [\r\n    {\r\n      \"idProduto\": \"Y9dL9Z0mvVWR5w0S\",\r\n      \"quantidade\": 3\r\n    }\r\n  ]\r\n}"
+            },
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos"
+              ],
+              "raw": "{{baseUrl}}/carrinhos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Não é permitido ter mais de 1 carrinho\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.62, rate_limit;st=ok;dur=0.20, auth;st=ok;dur=1.11, schema;st=ok;dur=0.12, rules;st=failed;dur=1.34, rules.single_cart;st=failed, rules.no_duplicate_product;st=not_run, rules.product_exists;st=not_run, rules.enough_stock;st=not_run, rules.safe_totals;st=not_run, write;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "5da3a1fca7b96ff363aa7051a01d744a;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:09:27 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "61"
+                }
+              ],
+              "name": "CT-23 Cadastrar mais de um carrinho por usuário como adm",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"produtos\": [\r\n    {\r\n      \"idProduto\": \"Y9dL9Z0mvVWR5w0S\",\r\n      \"quantidade\": 3\r\n    }\r\n  ]\r\n}"
+                },
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-24 Cadastrar carrinho sem token",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n  \"produtos\": [\r\n    {\r\n      \"idProduto\": \"Y9dL9Z0mvVWR5w0S\",\r\n      \"quantidade\": 1\r\n    }\r\n  ]\r\n}"
+            },
+            "header": [],
+            "method": "POST",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos"
+              ],
+              "raw": "{{baseUrl}}/carrinhos"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Token de acesso ausente, inválido, expirado ou usuário do token não existe mais\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "401"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.34, rate_limit;st=ok;dur=0.09, auth;st=failed;dur=0.15;reason=token_missing, schema;st=not_run, rules;st=not_run, write;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "12f818e266d43508ff988d300323967d"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:13:54 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "103"
+                }
+              ],
+              "name": "CT-24 Cadastrar carrinho sem token",
+              "originalRequest": {
+                "body": {
+                  "mode": "raw",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  },
+                  "raw": "{\r\n  \"produtos\": [\r\n    {\r\n      \"idProduto\": \"Y9dL9Z0mvVWR5w0S\",\r\n      \"quantidade\": 1\r\n    }\r\n  ]\r\n}"
+                },
+                "header": [],
+                "method": "POST",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-26 Buscar carrinho com ID inválido",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos",
+                "Cw5Nr8Yd3Mx1Fb6J"
+              ],
+              "raw": "{{baseUrl}}/carrinhos/Cw5Nr8Yd3Mx1Fb6J"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Carrinho não encontrado\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.12, rate_limit;st=ok;dur=0.17, schema;st=ok;dur=0.38, read;st=failed;dur=0.44"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "595c671ed64c81645a78fbac2d07138c"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:16:56 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "45"
+                }
+              ],
+              "name": "CT-26 Buscar carrinho com ID inválido",
+              "originalRequest": {
+                "header": [],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos",
+                    "Cw5Nr8Yd3Mx1Fb6J"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos/Cw5Nr8Yd3Mx1Fb6J"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-27 Cancelar compra como adm",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos",
+                "cancelar-compra"
+              ],
+              "raw": "{{baseUrl}}/carrinhos/cancelar-compra"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Registro excluído com sucesso. Estoque dos produtos reabastecido\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.20, rate_limit;st=ok;dur=0.10, auth;st=ok;dur=1.27, rules;st=ok;dur=2.83"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "2cd79acc15190242b8fb163d7803bbe4;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:27:50 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "86"
+                }
+              ],
+              "name": "CT-27 Cancelar compra como adm",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos",
+                    "cancelar-compra"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos/cancelar-compra"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-29 Cancelar compra sem token",
+          "request": {
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos",
+                "cancelar-compra"
+              ],
+              "raw": "{{baseUrl}}/carrinhos/cancelar-compra"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Token de acesso ausente, inválido, expirado ou usuário do token não existe mais\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "401"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.15, rate_limit;st=ok;dur=0.07, auth;st=failed;dur=0.15;reason=token_missing, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "c6206eb8de8e633333eeefea45fbda81"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:25:30 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "103"
+                }
+              ],
+              "name": "CT-29 Cancelar compra sem token",
+              "originalRequest": {
+                "header": [],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos",
+                    "cancelar-compra"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos/cancelar-compra"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-30 Concluir compra como administrador",
+          "request": {
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{tokenAdmin}}"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos",
+                "concluir-compra"
+              ],
+              "raw": "{{baseUrl}}/carrinhos/concluir-compra"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Registro excluído com sucesso\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "200"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.10, rate_limit;st=ok;dur=0.09, auth;st=ok;dur=1.08, rules;st=ok;dur=1.51"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "3570065ffcb9d3024f9ecb90bbc01923;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:29:07 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "51"
+                }
+              ],
+              "name": "CT-30 Concluir compra como administrador",
+              "originalRequest": {
+                "header": [
+                  {
+                    "key": "Authorization",
+                    "value": "{{tokenAdmin}}"
+                  }
+                ],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos",
+                    "concluir-compra"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos/concluir-compra"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "CT-31 Carrinho excluído após conclusão da compra",
+          "request": {
+            "header": [],
+            "method": "GET",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos",
+                "i862cx3ryrP8P6qT"
+              ],
+              "raw": "{{baseUrl}}/carrinhos/i862cx3ryrP8P6qT"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Carrinho não encontrado\"\n}",
+              "code": 200,
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "400"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.18, rate_limit;st=ok;dur=0.16, schema;st=ok;dur=0.14, read;st=failed;dur=0.20"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "518d2a439e749b8ce75fe16340ccceb0;o=1"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 14:29:58 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "45"
+                }
+              ],
+              "name": "CT-31 Carrinho excluído após conclusão da compra",
+              "originalRequest": {
+                "header": [],
+                "method": "GET",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos",
+                    "i862cx3ryrP8P6qT"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos/i862cx3ryrP8P6qT"
+                }
+              },
+              "status": "OK"
+            }
+          ]
+        },
+        {
+          "name": "CT-32 Concluir compra sem token",
+          "request": {
+            "header": [],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carrinhos",
+                "concluir-compra"
+              ],
+              "raw": "{{baseUrl}}/carrinhos/concluir-compra"
+            }
+          },
+          "response": [
+            {
+              "_postman_previewlanguage": "json",
+              "body": "{\n  \"message\": \"Token de acesso ausente, inválido, expirado ou usuário do token não existe mais\"\n}",
+              "cookie": [],
+              "header": [
+                {
+                  "key": ":status",
+                  "value": "401"
+                },
+                {
+                  "key": "x-robots-tag",
+                  "value": "noindex"
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "access-control-expose-headers",
+                  "value": "X-ServeRest-Stages,Retry-After"
+                },
+                {
+                  "key": "x-dns-prefetch-control",
+                  "value": "off"
+                },
+                {
+                  "key": "x-frame-options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=15552000; includeSubDomains"
+                },
+                {
+                  "key": "x-download-options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "x-content-type-options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "x-xss-protection",
+                  "value": "1; mode=block"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "x-serverest-stages",
+                  "value": "body;st=ok;dur=0.09, rate_limit;st=ok;dur=0.06, auth;st=failed;dur=0.11;reason=token_missing, rules;st=not_run"
+                },
+                {
+                  "key": "x-cloud-trace-context",
+                  "value": "aa4bab3893342b4d2813610466ddde6a"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 03 Dec 2026 15:02:00 GMT"
+                },
+                {
+                  "key": "server",
+                  "value": "Google Frontend"
+                },
+                {
+                  "key": "content-length",
+                  "value": "103"
+                }
+              ],
+              "name": "CT-32 Concluir compra sem token",
+              "originalRequest": {
+                "header": [],
+                "method": "DELETE",
+                "url": {
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "carrinhos",
+                    "concluir-compra"
+                  ],
+                  "raw": "{{baseUrl}}/carrinhos/concluir-compra"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "name": "04 Carrinhos"
+    }
+  ],
+  "variable": [
+    {
+      "key": "bearer_token_154z",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_06c2",
+      "secret": true
+    },
+    {
+      "key": "bearer_token_0dyj",
+      "secret": true
+    },
+    {
+      "key": "bearer_token_05f5",
+      "secret": true
+    }
+  ]
+}
