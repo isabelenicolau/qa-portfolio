@@ -1,22 +1,30 @@
 # QA Portfolio
 
-Repositório dedicado à apresentação de projetos práticos de Quality Assurance, testes de software, automação e qualidade de dados.
+Repositório de projetos práticos de Quality Assurance e testes de software, com foco em testes manuais, testes de API, automação e qualidade de software.
 
 ## Projetos
 
 | Projeto | Descrição | Status |
 |---|---|---|
-| [ServeRest API Testing](./serverest-api-testing/README.md) | Testes manuais de API REST com Postman, incluindo planejamento, casos de teste, evidências e documentação de defeitos. | Em execução |
+| [ServeRest API Testing](./serverest-api-testing/README.md) |  Testes manuais de API REST com Postman, incluindo plano de testes, 35 casos de teste em 4 áreas funcionais, evidências, teste exploratório e registro de vulnerabilidade (BUG-001). | Execução manual concluída (35/35). |
 
 ## Competências demonstradas
 
 - Fundamentos de testes de software
-- Planejamento e documentação de testes
-- Testes funcionais e negativos
-- Testes de API REST
-- Análise de respostas HTTP
-- Postman e Swagger
-- Git e GitHub
-- Qualidade de dados
+- Elaboração de planos de teste
+- Leitura e análise de documentação de API (Swagger)
+- Escrita de cenários e casos de teste (fluxo principal, alternativo e exceção)
+- Testes de API REST com Postman (coleções, ambientes e variáveis)
+- Testes de autenticação e autorização (401 e 403)
+- Registro de evidências e relatos de bug (severidade e prioridade)
+- Teste exploratório
+- Documentação técnica e versionamento com Git e GitHub
 
-Mais projetos serão adicionados conforme o desenvolvimento do portfólio.
+## Em desenvolvimento
+
+- Automação dos casos do ServeRest em Python
+- Testes de segurança de API
+
+## Contato
+
+[LinkedIn](www.linkedin.com/in/isabele-nicolau)
