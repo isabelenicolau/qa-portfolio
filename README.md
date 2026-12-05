@@ -27,4 +27,4 @@ Repositório de projetos práticos de Quality Assurance e testes de software, co
 
 ## Contato
 
-[LinkedIn](www.linkedin.com/in/isabele-nicolau)
+[linkedin.com/in/isabele-nicolau](https://www.linkedin.com/in/isabele-nicolau/)
